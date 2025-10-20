@@ -10,7 +10,7 @@
   - [Entrada y Salida](entrada-salida)
   - [Comentarios](comentarios)
 - 3. Estructuras de Control:
-  - [Condicionales (if, elif, else)](control/condicionales
+  - [Condicionales (if, elif, else)](condicionales)
   - [Bucle while](bucle-while)
   - [Bucle for](bucle-for)
   - [Break, Continue y Pass](break-continue-pass)
