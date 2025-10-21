@@ -350,6 +350,34 @@ if resultado is None:
     print("No hay resultado")
 ```
 
+
+## Anotaciones de tipo (Type Hints)
+
+Python permite especificar el tipo de dato esperado usando anotaciones de tipo:
+
+```python
+mi_variable: bool = True
+```
+
+Esta línea hace lo siguiente:
+- **Declara una variable** llamada `mi_variable`
+- **Especifica que es de tipo booleano** usando `: bool`
+- **Asigna el valor** `True` a la variable
+
+Las anotaciones de tipo son opcionales y no afectan la ejecución, pero proporcionan:
+- **Mejor legibilidad del código**
+- **Ayuda a los editores** con autocompletado
+- **Detección de errores** con herramientas como mypy
+- **Documentación implícita** del tipo esperado
+
+```python
+# Ejemplos de anotaciones de tipo
+nombre: str = "Ana"
+edad: int = 25
+precio: float = 19.99
+activo: bool = True
+```
+
 ## Conversión de Tipos (Type Casting)
 
 ### Conversión Explícita
