@@ -1,0 +1,64 @@
+[Phyton](index)
+- 1. Introducción:
+  - [¿Qué es Python?](que-es-python)
+  - [Instalación y Configuración](instalacion)
+  - [Tu Primer Programa](primer-programa)
+  - [Editores y IDEs](editores)
+- 2. Fundamentos Básicos:
+  - [Variables y Tipos de Datos](variables-tipos)
+  - [Operadores](fundamentos/operadores)
+  - [Entrada y Salida](entrada-salida)
+  - [Comentarios](comentarios)
+- 3. Estructuras de Control:
+  - [Condicionales (if, elif, else)](condicionales)
+  - [Bucle while](bucle-while)
+  - [Bucle for](bucle-for)
+  - [Break, Continue y Pass](break-continue-pass)
+- 4. Estructuras de Datos:
+  - 4.1 Listas: estructuras/listas.md
+  - 4.2 Tuplas: estructuras/tuplas.md
+  - 4.3 Diccionarios: estructuras/diccionarios.md
+  - 4.4 Conjuntos (Sets): estructuras/conjuntos.md
+  - 4.5 Strings Avanzado: estructuras/strings.md
+- 5. Funciones:
+  - 5.1 Definición de Funciones: funciones/definicion.md
+  - 5.2 Parámetros y Argumentos: funciones/parametros.md
+  - 5.3 Return y Scope: funciones/return-scope.md
+  - 5.4 Funciones Lambda: funciones/lambda.md
+  - 5.5 Decoradores Básicos: funciones/decoradores.md
+- 6. Programación Orientada a Objetos:
+  - 6.1 Clases y Objetos: poo/clases-objetos.md
+  - 6.2 Atributos y Métodos: poo/atributos-metodos.md
+  - 6.3 Herencia: poo/herencia.md
+  - 6.4 Polimorfismo: poo/polimorfismo.md
+  - 6.5 Encapsulamiento: poo/encapsulamiento.md
+- 7. Manejo de Archivos:
+  - 7.1 Lectura de Archivos: archivos/lectura.md
+  - 7.2 Escritura de Archivos: archivos/escritura.md
+  - 7.3 Trabajar con CSV: archivos/csv.md
+  - 7.4 Trabajar con JSON: archivos/json.md
+- 8. Manejo de Errores:
+  - 8.1 Excepciones: errores/excepciones.md
+  - 8.2 Try, Except, Finally: errores/try-except.md
+  - 8.3 Crear Excepciones Propias: errores/excepciones-propias.md
+- 9. Módulos y Paquetes:
+  - 9.1 Importar Módulos: modulos/importar.md
+  - 9.2 Crear Módulos Propios: modulos/crear-modulos.md
+  - 9.3 Paquetes: modulos/paquetes.md
+  - 9.4 Módulos de la Biblioteca Estándar: modulos/biblioteca-estandar.md
+- 10. Conceptos Avanzados:
+  - 10.1 List Comprehensions: avanzado/list-comprehensions.md
+  - 10.2 Generadores: avanzado/generadores.md
+  - 10.3 Iteradores: avanzado/iteradores.md
+  - 10.4 Context Managers: avanzado/context-managers.md
+- 11. Bibliotecas Populares:
+  - 11.1 NumPy: bibliotecas/numpy.md
+  - 11.2 Pandas: bibliotecas/pandas.md
+  - 11.3 Matplotlib: bibliotecas/matplotlib.md
+  - 11.4 Requests: bibliotecas/requests.md
+- 12. Proyectos Prácticos:
+  - 12.1 Calculadora: proyectos/calculadora.md
+  - 12.2 Lista de Tareas: proyectos/todo-list.md
+  - 12.3 Análisis de Datos: proyectos/analisis-datos.md
+  - 12.4 Web Scraping Básico: proyectos/web-scraping.md
+- Recursos Adicionales: recursos.md
